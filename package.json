@@ -1,0 +1,7 @@
+{
+  "name": "vic-shipcode",
+  "private": true,
+  "dependencies": {
+    "@nichoc0-bastion/buildkit": "*"
+  }
+}
